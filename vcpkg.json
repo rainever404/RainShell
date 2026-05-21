@@ -1,0 +1,15 @@
+{
+  "name": "rainshell",
+  "version-string": "0.1.0",
+  "dependencies": [
+    {
+      "name": "curl",
+      "default-features": false,
+      "features": [
+        "non-http",
+        "ssl",
+        "sspi"
+      ]
+    }
+  ]
+}
